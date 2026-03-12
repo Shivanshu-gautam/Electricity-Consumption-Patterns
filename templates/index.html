@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Electricity Consumption Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>Plugging into the Future</h1>
+        <h2>An Exploration of Electricity Consumption Patterns</h2>
+    </header>
+
+    <section>
+        <p>
+        Electricity is a vital driver of economic activity, and its consumption reflects both
+        industrial productivity and household energy access. This project analyzes electricity
+        consumption patterns across Indian states from January 2019 to December 2020 including
+        the COVID-19 lockdown period.
+        </p>
+    </section>
+
+    <section>
+        <h3>Project Scenarios</h3>
+
+        <ul>
+            <li><b>Scenario 1:</b> Change in overall electricity consumption trends</li>
+            <li><b>Scenario 2:</b> Regional variations in electricity demand</li>
+            <li><b>Scenario 3:</b> Recovery of electricity demand after COVID-19 lockdown</li>
+        </ul>
+    </section>
+
+    <section class="navigation">
+        <h3>Explore Project</h3>
+
+        <a href="/dashboard">View Dashboard</a>
+        <a href="/story">View Story</a>
+    </section>
+
+    <footer>
+        <p>Electricity Consumption Analysis Project | Flask + Tableau</p>
+    </footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

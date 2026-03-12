@@ -1,0 +1,1 @@
+ console.log("Electricity Consumption Project Loaded");
